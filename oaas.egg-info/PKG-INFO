@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: oaas
+Version: 0.1.0
+Summary: Observability-as-a-Service SDK for LangGraph agents
+Author: OAAS Team
+Requires-Python: >=3.9
+Requires-Dist: langchain
+Requires-Dist: langchain-core
+Requires-Dist: langchain-ollama
+Requires-Dist: openinference-instrumentation-langchain
+Requires-Dist: langfuse
+Requires-Dist: langsmith
+Requires-Dist: sentry-sdk
+Requires-Dist: opentelemetry-sdk
+Requires-Dist: opentelemetry-exporter-otlp
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
